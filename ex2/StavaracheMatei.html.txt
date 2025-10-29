@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pagina mea</title>
+</head>
+<body>
+<p>Nume: Stavarache</p>
+<p>Prenume: Matei</p>
+<p>E-mail: <a href="stavarache.vi.matei@student.utcluj.ro">stavarache.vi.matei@student.utcluj.ro</a></p>
+<img src="poza.jpg" alt="Poza barbat" width="200" height="200">
+<h1>Asteptari</h1
+<p>sa invat lucruri practice, pe care le voi folosi in viata de zi cu zi,-sa pot fi pregatit pentru a ma angaja cat de repede,sa particip intr-un proiect Erasmus</p>
+<h1>Discipline</h1>
+<table>
+	<thead>
+		<tr>
+			<th>Disciplina</th>
+			<th>An</th>
+			<th>Link</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>Inormatica aplicata</td>
+			<td>1</td>
+			<td><a href="https://etti.utcluj.ro/files/Acasa/Site/FiseDisciplina/EaRo/06.pdf".Click aici</a><td>
+		</tr>
+		<tr>
+			<td>Analiza matematica</td>
+			<td>1</td>
+			<td><a href="https://etti.utcluj.ro/files/Acasa/Site/FiseDisciplina/EaRo/01.pdf".Click aici</a><td>
+		</tr>
+
+		<tr>
+			<td>Fizica</td>
+			<td>1</td>
+			<td><a href="https://etti.utcluj.ro/files/Acasa/Site/FiseDisciplina/EaRo/03.pdf".Click aici</a><td>
+		</tr>
+	<tbody>
+</table>
+</body>
+</html>
